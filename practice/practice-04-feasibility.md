@@ -17,7 +17,6 @@ Bring the service targets and demand forecast, platform/radio design, node/beam 
 3. Are the alternatives TN, NTN, and hybrid variants, different orbits/platforms, shared versus dedicated infrastructure, or different rollout scopes?
 4. What service targets are common to both options, and where does one option provide a lower service level?
 5. Which assumptions should be held constant to make the comparison fair (demand, timeframe, geography, availability, and terminal ownership)?
-6. What evidence would cause the group to switch from the preferred option to the alternative?
 
 **Record:** a comparison table with two or more options and the same scope, horizon, and service assumptions.
 
