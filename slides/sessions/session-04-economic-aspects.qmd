@@ -86,6 +86,12 @@ $$
 PV(TCO) = K_{CAPEX} + \sum_{t=0}^{N_{years}} \frac{K_{OPEX}[t]}{(1+r)^t}
 $$
 
+
+:::{.notes}
+- At a positive discount rate, future money is worth less today. For example, at 5%, $100 received one year from now has a present value of \(100/1.05 \approx \$95.24\).
+- The factor $(1+r)^t$ is used to grow a present amount into a future value; dividing by it brings a future amount back to the present.
+:::
+
 ## Discount rate
 
 - Intuition behind the discounted rate $r$:
